@@ -14,7 +14,7 @@ Nudge is a personal reminder, organization, and time-investment app designed to 
 
 **[⬇️ Download Nudge v1.2.2](https://github.com/LuckyLogos/Nudge/releases/download/v1.2.2/Nudge.apk)**
 
-**Version:** 1.2.2 · **Android APK** · **19.48 MB**
+**Version:** 1.2.2 · **Android APK** · **20.42 MB**
 
 Nudge is ready for everyday use.
 
